@@ -1,0 +1,23 @@
+LA ESTANCIA — SITIO WEB INICIAL
+
+ARCHIVOS
+- index.html: estructura y textos del sitio.
+- styles.css: diseño visual, colores y adaptación a celular.
+- script.js: menú móvil y año automático.
+
+IMPORTANTE ANTES DE PUBLICAR
+1. Reemplazar las fotografías provisionales por fotos reales de La Estancia.
+2. Revisar el correo de contacto hola@laestancia.com.ar y cambiarlo por el correo real.
+3. Cuando haya un evento próximo, agregar su tarjeta y el enlace de Passline en la sección Próximos eventos.
+4. Revisar textos, fechas y datos antes de publicar.
+
+PUBLICAR GRATIS CON GITHUB PAGES
+1. Crear/iniciar sesión en https://github.com
+2. Crear un repositorio nuevo llamado la-estancia-web.
+3. Subir los tres archivos (index.html, styles.css y script.js) a la raíz del repositorio.
+4. Entrar en Settings > Pages.
+5. En Build and deployment, elegir Deploy from a branch.
+6. Elegir la rama main y la carpeta /(root), guardar.
+7. GitHub generará una dirección pública con formato https://TU-USUARIO.github.io/la-estancia-web/.
+
+No hace falta instalar nada ni escribir código para publicar. Para cambiar textos o enlaces, se pueden editar los archivos desde la propia web de GitHub.
